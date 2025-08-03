@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Lambert's Furniture Shop</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+      background-image: url('../images/background/pexels-photo-280232.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 20px 30px;
+      border-bottom: 1px solid #ddd;
+      text-align: center;
+    }
+
+    .nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .nav-links li a.active,
+    .nav-links li a:hover {
+      color: #007bff;
+    }
+
+    .hero {
+      background: url('images/hero.jpg') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero-text {
+      background-color: rgba(0,0,0,0.5);
+      padding: 30px;
+      border-radius: 8px;
+      color: #fff;
+    }
+
+    .hero-text h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      background-color: #007bff;
+      color: #fff;
+      padding: 12px 24px;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+
+    .categories {
+      padding: 40px 20px;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .category-card {
+      background-color: whitesmoke;
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .category-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .category-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    .category-card h3 {
+      margin-top: 10px;
+      font-size: 20px;
+    }
+
+    .about-description {
+      max-width: 900px;
+      margin: 40px auto;
+      background-color: #f1efef;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      font-size: 18px;
+      line-height: 1.8;
+      color: #444;
+      text-align: justify;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #222;
+      color: #fff;
+      margin-top: 40px;
+    }
+    .slider-wrapper {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  background: #fff;
+  padding: 20px 0;
+}
+
+.slider-track {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scrollLeft 40s linear infinite;
+}
+
+.slider-track img {
+  height: 200px;
+  width: auto;
+  margin: 0 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.slider-track img:hover {
+  transform: scale(1.05);
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+    <h1 style="text-align: center; font-size: 2.2rem; color: #333;">Lambert's Furniture Shop</h1>
+    <nav style="margin-top: 10px;">
+      <ul class="nav-links" style="display: flex; justify-content: center; gap: 20px; list-style: none; padding: 0;">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="about.html">About us</a></li>
+
+      </ul>
+    </nav>
+  </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Make Your Home Comfortable</h2>
+      <p>Shop top-quality furniture for every room. Find your perfect fit today.</p>
+      <a href="products.html" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <section class="categories">
+    <h2 class="section-title">Featured Categories</h2>
+    <div class="slider-wrapper">
+  <div class="slider-track">
+    <img src="../images/chairs/pexels-photo-276583.jpeg" alt="Chair 1" />
+    <img src="../images/chairs/pexels-photo-5806958.jpeg" alt="Chair 2" />
+    <img src="../images/bed/pexels-photo-164595.jpeg" alt="Bed 1" />
+    <img src="../images/bed/pexels-photo-1454806.jpeg" alt="Bed 2" />
+    <img src="../images/doors/pexels-photo-277787.jpeg" alt="Door 1" />
+    <img src="../images/doors/pexels-photo-291647.jpeg" alt="Door 2" />
+    <img src="../images/cupboard/pexels-photo-4031013.jpeg" alt="Cupboard 1" />
+    <img src="../images/cupboard/pexels-photo-5998041.jpeg" alt="Cupboard 2" />
+
+    <!-- Repeated images for smooth looping -->
+    <img src="../images/chairs/pexels-photo-276583.jpeg" alt="Chair 1" />
+    <img src="../images/chairs/pexels-photo-5806958.jpeg" alt="Chair 2" />
+    <img src="../images/bed/pexels-photo-164595.jpeg" alt="Bed 1" />
+    <img src="../images/bed/pexels-photo-1454806.jpeg" alt="Bed 2" />
+    <img src="../images/doors/pexels-photo-277787.jpeg" alt="Door 1" />
+    <img src="../images/doors/pexels-photo-291647.jpeg" alt="Door 2" />
+    <img src="../images/cupboard/pexels-photo-4031013.jpeg" alt="Cupboard 1" />
+    <img src="../images/cupboard/pexels-photo-5998041.jpeg" alt="Cupboard 2" />
+  </div>
+</div>
+
+  </section>
+
+  <section class="about-description">
+    <h2 style="text-align:center; color:#116979; margin-bottom: 20px;">About Lambert's Furniture Shop</h2>
+    <p>
+      Discover timeless elegance and reliable craftsmanship at <strong>Lambert's Furniture Shop</strong>, your trusted destination for premium furniture. We specialize in offering high-quality <strong>chairs</strong>, beautifully crafted <strong>doors</strong>, spacious <strong>cupboards</strong>, and luxurious <strong>beds</strong> designed to elevate every living space.
+      <br><br>
+      Whether you're upgrading a single room or furnishing an entire home, our collection blends style, comfort, and durability to meet your needs. Every product is carefully selected to reflect quality and sophistication, ensuring your home feels both functional and inviting.
+      <br><br>
+      Enjoy a seamless online shopping experience, competitive pricing, and reliable customer service that puts your satisfaction first. At <strong>Lambert's Furniture Shop</strong>, we're committed to helping you create a space you’ll love to live in.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Lambert's Furniture Shop. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

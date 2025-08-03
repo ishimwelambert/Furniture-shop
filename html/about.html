@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Lambert's Furniture Shop</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url('../images/background/pexels-photo-280232.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      color: #f4f4f4;
+    }
+
+    header {
+      background-color: rgba(0, 0, 0, 0.85);
+      padding: 30px 20px;
+      text-align: center;
+      color: #f2c94c;
+      font-size: 2.2em;
+      letter-spacing: 1px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+      background-color: rgba(0, 0, 0, 0.75);
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.5);
+    }
+
+    h2 {
+      color: #f2c94c;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-text {
+      flex: 1 1 400px;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #e0e0e0;
+    }
+
+    .about-image {
+      flex: 1 1 300px;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 0 12px rgba(255,255,255,0.1);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .gallery-item {
+      background-color: rgba(255, 255, 255, 0.06);
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      backdrop-filter: blur(3px);
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.03);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .gallery-item p {
+      padding: 12px;
+      font-size: 0.95rem;
+      color: #eaeaea;
+    }
+
+    footer {
+      margin-top: 50px;
+      background-color: rgba(0, 0, 0, 0.9);
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 0.95rem;
+    }
+
+    a {
+      color: #f2c94c;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    About Lambert's Furniture Shop
+  </header>
+
+  <main>
+    <h2>Who We Are</h2>
+    <div class="about-container">
+      <div class="about-text">
+        <p><strong>Lambert's Furniture Shop</strong> is a locally owned business based in <strong>Gisozi, Rwanda</strong>. We create stylish, functional, and long-lasting furniture pieces for homes and businesses alike.</p>
+        <p>From custom wardrobes to luxury sofas, our expert artisans bring your vision to life. Every item is made with quality materials and true craftsmanship.</p>
+        <p>Our shop is proudly managed by <strong>Ishimwe Lambert</strong>, an innovator in sustainable and elegant furniture design.</p>
+        <p><strong>Contact Us:</strong><br>
+          Phone: 0780898539<br>
+          Email: <a href="mailto:ishimwelambert87@gmail.com">ishimwelambert87@gmail.com</a></p>
+      </div>
+      <div class="about-image">
+        <img src="images/about/company-view.jpg" alt="Company View" />
+      </div>
+    </div>
+
+    <h2>Our Workshop & Showroom</h2>
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="../images/background/CARPENTRY-CLAMPS-Custom-800x400.jpg" alt="Workshop">
+        <p>Crafting furniture with care and precision in our workshop.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="../images/background/GFP-Machines-wood-working-showroom-and-factory-1-1024x680.jpg" alt="Factory">
+        <p>Our wood-processing area where raw materials come to life.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="../images/background/Second-Hand-Furniture-Market-in-Delhi.jpg" alt="Shop display">
+        <p>A rich selection of sofas, chairs, and elegant furniture pieces.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="../images/background/Capture.PNG" alt="Bedroom furniture">
+        <p>Wardrobes and beds designed with comfort and style in mind.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="../images/background/new1.jpg" alt="Additional Showroom View">
+        <p>Our showroom welcomes you with warm displays and handcrafted items.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="../images/background/new2.jpg" alt="Team at work">
+        <p>Meet our passionate team that brings your furniture dreams to life.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Lambert's Furniture Shop | Built by Ishimwe Lambert
+  </footer>
+
+</body>
+</html>
+

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Furniture Products</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #b8dbf0;
+      color: #333;
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+      background-image: url('../images/background/pexels-photo-280232.jpeg');
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  font-family: "Segoe UI", sans-serif;
+  color: #333
+    }
+
+    h2.category-title {
+      text-align: center;
+      color: rgb(193, 233, 14);
+      margin: 40px 0 20px;
+      font-size: 24px;
+      background-color: #45a049;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2c3e50;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .product {
+      border: 1px solid #ccc;
+      padding: 10px;
+      width: 220px;
+      text-align: center;
+      background-color: khaki;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .product:hover {
+      transform: scale(1.03);
+    }
+
+    .product img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    .view-cart {
+      float: right;
+      font-size: 18px;
+      text-decoration: none;
+      color: #333;
+      margin: 10px 20px;
+    }
+  </style>
+  <script src="../js/cart.js" defer></script>
+</head>
+<body>
+
+  <a href="cart.html" class="view-cart">🛒 View Cart</a>
+  <h1>Furniture Store</h1>
+
+  <!-- Chairs Section -->
+  <section>
+    <h2 class="category-title">Chairs</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="../images/chairs/chair1.jpg" alt="Chair 1">
+        <h3>Classic Armchair</h3>
+        <p>$120</p>
+        <button onclick="addToCart('chair1', 'Classic Armchair', 120, '../images/chairs/chair1.jpg')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/chairs/chair2.jpg" alt="Chair 2">
+        <h3>Modern Lounge Chair</h3>
+        <p>$145</p>
+        <button onclick="addToCart('chair2', 'Modern Lounge Chair', 145, '../images/chairs/chair2.jpg')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/chairs/chair3.jpg" alt="Chair 3">
+        <h3>Wooden Rocking Chair</h3>
+        <p>$170</p>
+        <button onclick="addToCart('chair3', 'Wooden Rocking Chair', 170, '../images/chairs/chair3.jpg')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/chairs/chair4.jpg" alt="Chair 4">
+        <h3>Ergonomic Office Chair</h3>
+        <p>$190</p>
+        <button onclick="addToCart('chair4', 'Ergonomic Office Chair', 190, '../images/chairs/chair4.jpg')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doors Section -->
+  <section>
+    <h2 class="category-title">Doors</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="../images/doors/door1.webp" alt="Door 1">
+        <h3>Classic Wooden Door</h3>
+        <p>$250</p>
+        <button onclick="addToCart('door1', 'Classic Wooden Door', 250, '../images/doors/door1.webp')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/doors/door2.webp" alt="Door 2">
+        <h3>Sliding Glass Door</h3>
+        <p>$300</p>
+        <button onclick="addToCart('door2', 'Sliding Glass Door', 300, '../images/doors/door2.webp')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/doors/door3.webp" alt="Door 3">
+        <h3>Steel Security Door</h3>
+        <p>$380</p>
+        <button onclick="addToCart('door3', 'Steel Security Door', 380, '../images/doors/door3.webp')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/doors/door4.jpg" alt="Door 4">
+        <h3>Modern PVC Door</h3>
+        <p>$275</p>
+        <button onclick="addToCart('door4', 'Modern PVC Door', 275, '../images/doors/door4.jpg')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cupboards Section -->
+  <section>
+    <h2 class="category-title">Cupboards</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="../images/cupboard/cupboard.webp" alt="Cupboard 1">
+        <h3>2-Door Wardrobe</h3>
+        <p>$420</p>
+        <button onclick="addToCart('cupboard1', '2-Door Wardrobe', 420, '../images/cupboard/cupboard.webp')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/cupboard/cupboard2.webp" alt="Cupboard 2">
+        <h3>Kitchen Cabinet</h3>
+        <p>$360</p>
+        <button onclick="addToCart('cupboard2', 'Kitchen Cabinet', 360, '../images/cupboard/cupboard2.webp')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/cupboard/cupboard3.jpg" alt="Cupboard 3">
+        <h3>Modern Cupboard</h3>
+        <p>$390</p>
+        <button onclick="addToCart('cupboard3', 'Modern Cupboard', 390, '../images/cupboard/cupboard3.jpg')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/cupboard/cupboard4.webp" alt="Cupboard 4">
+        <h3>Bathroom Cupboard</h3>
+        <p>$310</p>
+        <button onclick="addToCart('cupboard4', 'Bathroom Cupboard', 310, '../images/cupboard/cupboard4.webp')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beds Section -->
+  <section>
+    <h2 class="category-title">Beds</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="../images/bed/bed1.webp" alt="Bed 1">
+        <h3>King Size Bed</h3>
+        <p>$800</p>
+        <button onclick="addToCart('bed1', 'King Size Bed', 800, '../images/bed/bed1.webp')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/bed/bed2.webp" alt="Bed 2">
+        <h3>Double Bed Frame</h3>
+        <p>$700</p>
+        <button onclick="addToCart('bed2', 'Double Bed Frame', 700, '../images/bed/bed2.webp')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/bed/bed3.jpg" alt="Bed 3">
+        <h3>Wooden Bunk Bed</h3>
+        <p>$650</p>
+        <button onclick="addToCart('bed3', 'Wooden Bunk Bed', 650, '../images/bed/bed3.jpg')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="../images/bed/bed4.jpg" alt="Bed 4">
+        <h3>Modern Storage Bed</h3>
+        <p>$850</p>
+        <button onclick="addToCart('bed4', 'Modern Storage Bed', 850, '../images/bed/bed4.jpg')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
+
+
